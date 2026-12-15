@@ -161,24 +161,7 @@ void registration(){
 
 
 
-void hub(){
-	
-	cout << "1. Register New Student\n2. Display All Students\n3. Search Student\n4. Update Student Record\n5. Delete Student\n6. Calculate Student Result\n7. Display Class Result Sheet\n8. Exit" ;
-	cout << "\n\n Enter your choice:" ;
-	int choice ; 
-	int arr[] = {1,2,3,4,5,6,7,8} ;
-	cin >> choice ;
-	if(choice == arr[0]){
-		cout << "Function is moved to Registration Mode\n" << endl;
-		
-		registration(); 
-		
-	}
-	else if(choice == arr[1]){
-		cout << "Ok Now you want to check the data nice  "<<endl;
-		display(); 
-	}
-}
+
 
 
 int main(){
