@@ -1,0 +1,4 @@
+ID	Name of student 	Semester	Total Subjects	Subjects output With marks 
+1	SHeikh			1		1			math : 90
+ID	Name of student 	Semester	Total Subjects	Subjects output With marks 
+2	Shiektj			1		1			kis : 90
