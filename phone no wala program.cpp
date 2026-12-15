@@ -14,9 +14,7 @@ int main (){
 	cout << "Enter your Phone no .  :" ; 
 	cin >> p1.number ;
 
+	cout << "Phone No . 1 : " << p1.nationalcode << " " << p1.areacode << " " << p1.number << endl;
 	
-	cout << p1.nationalcode << p2.nationalcode << endl;
-	cout << p1.areacode << p2.areacode << endl ; 
-	cout << p1.number << p2.number << endl; 
 	
 }
